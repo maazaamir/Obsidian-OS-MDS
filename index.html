@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obsidian OS | MDS Studio Elite Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div id="app-container">
+        <nav class="sidebar">
+            <div class="logo-section">
+                <div class="logo-icon">M</div>
+                <span>MDS STUDIO</span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#" class="nav-item active"><i class="ri-dashboard-3-line"></i> Dashboard</a>
+                <a href="#" class="nav-item"><i class="ri-pulse-line"></i> Revenue</a>
+                <a href="#" class="nav-item"><i class="ri-folder-6-line"></i> Archive</a>
+                <a href="#" class="nav-item"><i class="ri-customer-service-2-line"></i> Support</a>
+                <a href="#" class="nav-item"><i class="ri-settings-5-line"></i> Settings</a>
+            </div>
+
+            <div class="user-profile">
+                <div class="profile-avatar">MA</div>
+                <div class="user-info">
+                    <p class="user-name">Maaz Aamir</p>
+                    <p class="user-rank">Pro Developer</p>
+                </div>
+            </div>
+        </nav>
+
+        <main class="workspace">
+            <div class="mobile-nav-toggle" onclick="toggleSidebar()">
+    <i class="ri-menu-2-line"></i>
+</div>
+            <header class="top-nav">
+                <div class="search-bar">
+                    <i class="ri-search-line"></i>
+                    <input type="text" placeholder="Search MDS projects...">
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary">Documentation</button>
+                    <button class="btn-primary">Get License</button>
+                </div>
+            </header>
+
+            <div class="hero-section">
+                <h1>Obsidian <span class="accent">OS 1.0</span></h1>
+                <p>The ultimate high-end SaaS framework for elite developers.</p>
+            </div>
+
+            <section class="dashboard-grid">
+                <div class="glass-card chart-card magnetic-card">
+                    <div class="card-header">
+                        <h3>Revenue Analytics</h3>
+                        <span class="trend up">+14.5% <i class="ri-arrow-right-up-line"></i></span>
+                    </div>
+                    <div class="canvas-wrapper">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="glass-card list-card magnetic-card">
+                    <div class="card-header">
+                        <h3>Recent Drops</h3>
+                    </div>
+                    <div class="project-list">
+                        <div class="list-item">
+                            <div class="item-info">
+                                <strong>Project 035</strong>
+                                <span>Nexus Genesis Hero</span>
+                            </div>
+                            <span class="status-tag">Live</span>
+                        </div>
+                        <div class="list-item">
+                            <div class="item-info">
+                                <strong>Project 033</strong>
+                                <span>Magnetic Portfolio</span>
+                            </div>
+                            <span class="status-tag">Live</span>
+                        </div>
+                        <div class="list-item">
+                            <div class="item-info">
+                                <strong>Project 034</strong>
+                                <span>Liquid Tab Bar</span>
+                            </div>
+                            <span class="status-tag archived">Archived</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
